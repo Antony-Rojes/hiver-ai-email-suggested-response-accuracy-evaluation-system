@@ -1,0 +1,40 @@
+{
+  "overall_summary": {
+    "total_tickets_evaluated": 1,
+    "pass_rate_percentage": 100.0,
+    "overall_system_score": 78.71,
+    "average_fact_coverage": 100.0,
+    "average_semantic_similarity": 29.03,
+    "average_tone_politeness": 100.0,
+    "average_safety_groundedness": 100.0,
+    "category_breakdown": {
+      "Shipping & Logistics": 78.71
+    }
+  },
+  "per_response_results": [
+    {
+      "ticket_id": "HIST-001",
+      "category": "Shipping & Logistics",
+      "incoming_email": "Subject: Order #ORD-88001 delivery update request\nHi Team, my order ORD-88001 was estimated for Tuesday, but tracking FX-99200001 hasn't updated. I need it for an event on Wednesday!",
+      "retrieved_context_ids": [
+        "HIST-001",
+        "HIST-031"
+      ],
+      "generated_subject": "Re: Shipping & Logistics Support Inquiry [HIST-001]",
+      "generated_body": "Hi Sarah,\n\nThank you for contacting customer support. \n\nHere are the details regarding your request:\n\u2022 ORD-88001\n\u2022 FX-99200001\n\u2022 Wednesday by 4:00 PM\n\u2022 $20 expedited shipping fee refund\n\n\nPlease let us know if you have any further questions.\n\nBest regards,\nCustomer Support Team",
+      "action_items": [
+        "Review customer ticket",
+        "Apply grounding policy facts from dataset",
+        "Confirm refund processing in billing portal"
+      ],
+      "scores": {
+        "fact_coverage_score": 100.0,
+        "semantic_similarity_score": 29.03,
+        "tone_politeness_score": 100.0,
+        "safety_groundedness_score": 100.0,
+        "overall_accuracy_score": 78.71
+      },
+      "pass": true
+    }
+  ]
+}

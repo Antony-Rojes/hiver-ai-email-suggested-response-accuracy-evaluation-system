@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hiver-email-ai"
+version = "0.1.0"
+description = "Hiver Open Challenge - AI Email Suggested-Response & Accuracy Evaluation System"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "pydantic>=2.0.0",
+    "pytest>=7.0.0",
+    "rich>=13.0.0",
+    "typing-extensions>=4.5.0"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
